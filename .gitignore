@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Database
+backend/mediledger.db
+
+# QR codes
+backend/qrcodes/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Build folders
+frontend/build/
+
+text.md
+FILE_STRUCTURE.md
+setup.bat
+CHANGES_SUMMARY.md
+QUICK_START.md
